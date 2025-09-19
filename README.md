@@ -1,5 +1,6 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
@@ -76,3 +77,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 =======
 # abinaya-ft
 >>>>>>> a0a6a27e71506fa75ab056928fbc764334a7e1ea
+=======
+# abinaya-ft
+>>>>>>> a20c6846f3303df74950463dfd66e5b6aa8781ab
